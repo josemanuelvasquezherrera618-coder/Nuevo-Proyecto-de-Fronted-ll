@@ -15,7 +15,7 @@ function LayoutPrueba({ titulo, children }) {
           </div>
           <div className="bg-blue-900 text-white p-4 flex justify-between items-center">
             <p>copyright © 2026. Todos los derechos reservados.</p>
-            <p>Diseñado por: Alex Monroy</p>
+            <p>Diseñado por: Jocesito</p>
           </div>
         </div>
       </div>

@@ -10,7 +10,7 @@ function Sidebar() {
       <p className="text-white">
         <strong>Admin</strong>
       </p>
-      <p className="text-white">monroy@cesde.net</p>
+      <p className="text-white">josemanuelvasquezherrera618@gmail.com</p>
     </div>
   );
 }

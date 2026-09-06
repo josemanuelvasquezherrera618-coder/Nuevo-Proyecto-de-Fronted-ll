@@ -8,3 +8,21 @@ export const getStudents = async () => {
     }
     return data;
 };
+
+export const deleteStudent = async (studentId) => {
+    const { data, error } = await supabase.from('students').delete().eq('student_id', studentId);
+    if (error) {
+        console.error('Error deleting student:', error);
+        throw error;
+    }
+    return data;
+};
+export async function createStudent(student) {
+    const { data, error } = await supabase.from('students').insert([student]);
+    if (error) {
+        console.error('Error creating student:', error);
+        throw error;
+    }
+    return data;
+};
+
