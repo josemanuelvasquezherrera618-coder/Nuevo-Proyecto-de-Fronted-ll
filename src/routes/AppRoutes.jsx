@@ -10,7 +10,7 @@ function AppRoutes() {
     <Routes>
         <Route path="/" element={<Dashboard />} />
         <Route path="/dashboard" element={<Dashboard />} />
-        <Route path="/students" element={<Students />} />
+        <Route path="/Students" element={<Students />} />
         <Route path="/courses" element={<Courses />} />
         <Route path="/enrollments" element={<Enrollments />} />
         <Route path="/Prueba" element={<Prueba />} />

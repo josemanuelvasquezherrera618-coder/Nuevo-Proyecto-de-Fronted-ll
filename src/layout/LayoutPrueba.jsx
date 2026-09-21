@@ -1,23 +1,19 @@
-import Encabezado from "../components/Encabezado";
-import Sidebar from "../components/Sidebar";
 
-function LayoutPrueba({ titulo, children }) {
+function LayoutPrueba({ children, titulo }) {
   return (
-    <div className="flex min-h-screen">
-      <Sidebar />
-      <div className="bg-slate-200 flex-1">
-        <div className="flex flex-col min-h-screen">
-          <div>
-            <Encabezado titulo={titulo} />
-          </div>
-          <div className="flex-1 p-4">
-            {children}
-          </div>
-          <div className="bg-blue-900 text-white p-4 flex justify-between items-center">
-            <p>copyright © 2026. Todos los derechos reservados.</p>
-            <p>Diseñado por: Jocesito</p>
-          </div>
-        </div>
+    <div className="flex h-screen bg-slate-100 overflow-hidden">
+      {/* Tu Sidebar / Menú Lateral ya deberías tenerlo aquí o en el AppRoutes */}
+      
+      {/* Contenido Principal */}
+      <div className="flex-1 flex flex-col h-full overflow-y-auto">
+        <header className="bg-white shadow px-8 py-4">
+          <h1 className="text-2xl font-bold text-slate-800">{titulo}</h1>
+        </header>
+
+        <main className="flex-1 p-8">
+          {/* ESTO ES LO QUE HACE QUE APAREZCA LA TABLA Y EL BOTÓN */}
+          {children} 
+        </main>
       </div>
     </div>
   );
